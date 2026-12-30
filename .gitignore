@@ -1,0 +1,14 @@
+﻿*
+!*/
+
+!.git*
+!/*.uproject
+!/Source/**
+!/Config/**
+!/Plugins/**
+
+!/Content/**/*.uasset
+!/Content/**/*.umap
+
+/Plugins/**/Binaries/
+/Plugins/**/Intermediate/
