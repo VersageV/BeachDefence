@@ -1,0 +1,28 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Smart Project Cleaner",
+	"Description": "Safe C++ editor utility to find unused assets, fix redirectors, and organize your project using a Trash Bin system.",
+	"Category": "Tools",
+	"CreatedBy": "Under7akerStudio",
+	"CreatedByURL": "",
+	"DocsURL": "https://docs.google.com/document/d/1U6jzPowjSJBK84f0IjErYZsl7xDGf0h5spa-8DVQK6Y/edit?usp=sharing",
+	"MarketplaceURL": "",
+	"SupportURL": "mailto:k6363044@gmail.com",
+	"EngineVersion": "5.7.0",
+	"CanContainContent": true,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "SmartProjectCleaner",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Mac",
+				"Linux"
+			]
+		}
+	]
+}
